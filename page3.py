@@ -1,6 +1,7 @@
 from pyscript import display, document
 
 def add_members (e):
+    document.getElementById("output1").innerHTML = ""
 
     Grade_7 = {'Johnathan Price', 'John McTavish', 'Kyle Garrick', 'Simon Riley'}
     Grade_8 = {'Imran Zhakaev', 'Raul Menendez', 'Vladimir Makarov', 'Elias Walker'}        #all current members in the club
@@ -22,8 +23,10 @@ def add_members (e):
 
     total_members = len(all_members)    #how many student
 
-    member_list = "<br>".join(sorted(all_members))  #all members but alphabetical 
+    member_list = ", ".join(sorted(all_members))  #all members but alphabetical 
 
 
 
-    display(f'Total members: {total_members}<br><br>All members:<br>{member_list}', target="output1")
+    display(f"Total members: {total_members}", target="output1")
+    display("All members:", target="output1")
+    display(member_list, target="output1")

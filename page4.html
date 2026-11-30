@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+    <style>
+         #navbar{
+            width: 100%;
+            background-color: rgb(25, 40, 87);
+            height: 40px;
+            text-align: center;
+            padding: 7px;
+         }
+
+/*Almost all of this is from Grade 9 4th Quarter Project, from Group 6 (my group)*/
+#profile {
+    display: flex;         
+    gap: 50px;
+    padding: 20px;
+    padding-left: 95px;
+    max-width: 1100px;   
+    margin: 150px auto;   /* So don't collide with navbar*/
+    
+}
+
+ #profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto;
+    border: 3px solid #4f4f4f;
+    }
+
+/* Left box */
+#left {
+    flex: 1;
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Right pair of box */
+#right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;   /* Stacks boxes vertically */
+    gap: 20px;
+}
+
+/* Both the boxes */
+#top {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+#bottom {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    justify-content: center;
+}
+
+/* For equal height between the left and right boxes */
+#top {
+    min-height: 150px;
+}
+
+#bottom {
+    min-height: 150px;
+}
+
+#main {
+    margin-left: 60px;  
+}
+
+         
+        
+    </style>
+
+</head>
+<body>
+    <div id="navbar">
+        <a href="index.html">Member Identifier--☺️--</a>
+        <a href="page2.html">Element Fidner--🧪--</a>
+        <a href="page3.html">Members--🎶--</a>
+        <a href="page4.html">About the Creator</a>
+    </div>
+    <br><br>
+
+    <div style="text-align: center; justify-content: center; background-color: rgb(53, 72, 119);color: white; padding: 5px;"><b><h1>About me</h1></b></div>
+
+
+
+
+    <div id="profile">
+
+    <!-- Left box -->
+    <div id="left">
+
+        <h2>My Profile</h2>
+
+        <img src="Pic.jpeg" alt="Profile" id="profile-pic">
+
+        <div style="text-align: center;">
+        </div>
+
+        <br>
+
+        <p style="text-align: center;">Kiesha Irene F. Sebastian</p>
+        <p>Sup. This is the creator of this website from 10 Jade. It was so tiring making this, so I hope you enjoy it. I'd say that this is a culmination from some of my works from Grade 9 and all of my second quarter works from Grade 10.</p>
+
+    </div>
+
+    <!-- Right boxes -->
+    <div id="right">
+
+        <div id="top">
+            <h3>Facts About Me</h3>
+             <p>I like the color black.</p>
+             <p>I play around 6 sports.</p>
+             <p>I can play 3 instruments.</p>
+
+        </div>
+
+        <div id="bottom">
+            <h3>Guess the answer for a surprise</h3>
+            <p>What is my favorite movie?</p>
+            <input type="text" placeholder="Enter answer here..." class="form-control" id="guessinggame" required>
+            <br>
+            <div style="text-align: center; justify-content: center;">
+            <button type="button" py-click="guess">Guess</button>
+            </div>
+            <br>
+            <p id="output1" style="text-align: center; justify-content: center;"></p>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+    <script type="py" src="page4.py"></script>
+
+    <div style="position: fixed; bottom: 0; left: 0; width: 100%; height: 50px; opacity: 90%; background-color: #4C516D; text-align: center; color: white;"><p style="margin-top: 13px;">𝄞⨾𓍢ִ໋♬⋆.˚𝄢ᡣ𐭩 ‧₊˚♪ 𝄞₊˚⊹ Q2 ICT Project | Kiesha Sebastian (10-Jade) ‧₊˚♪ 𝄞₊˚⊹‧₊˚♪ 𝄞₊˚⊹♪𝄞♫ᝰ.ᐟ</p></div>  <!--From Q1 Project-->
+
+</body>
+</html>

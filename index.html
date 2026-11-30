@@ -17,7 +17,7 @@
         #headerthing{
             text-align: center;
             background-color: #3e8696;
-            color: white;
+            color: white;                   
             padding: 5px;
             
 
@@ -27,7 +27,7 @@
         form{
             text-align: center;
             justify-content: center;
-            width: 50%;
+            width: 50%;                 /* For the form itself*/
             height: auto;
             opacity: 85%;
             border: solid 5px rgb(9, 63, 84);
@@ -43,7 +43,7 @@
             justify-content: center;
             width: 35%;
             height: auto;
-            opacity: 80%;
+            opacity: 80%;       /* For the extra box below the form*/
             padding: 0%;
             background-color: #7bc5d6;
             border: solid 5px rgb(9, 63, 84);
@@ -70,7 +70,7 @@
 
     <div id="navbar">
     <a href="index.html">Member Identifier--☺️--</a>
-    <a href="page2.html">Element Fidner--🧪--</a>
+    <a href="page2.html">Element Fidner--🧪--</a>   <!-- Navbar-->
     <a href="page3.html">Members--🎶--</a>
     <a href="page4.html">About the Creator</a>
    </div>
@@ -79,28 +79,28 @@
     <div id="headerthing"><h1>‧₊˚♪ 𝄞₊˚⊹ Glee Club Member Identifier ‧₊˚♪ 𝄞₊˚⊹</h1>
     </div>
 
-<div style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center;"> <!--Just makes sure everything is centered and that every box is vertically displayed-->
     <br><br>
     <form>
     <br>
     <label for=""><p style="background-color: #4b8c9b; color: white; padding: 5px;"><b>First Name</b></p></label>
     <br>
-    <input type="" id="fnam" class="" placeholder="Enter first name here..." required>
+    <input type="" id="fnam" placeholder="Enter first name here..." class="form-control" style="width: 250px; margin: auto;" required> <!--Gets the first name inputted by user-->
     <Br><br>
     
     <label for=""><p style="background-color: #4b8c9b; color: white; padding: 5px;"><b>Last Name</b></p></label>
     <br>
-    <input type="" id="lnam" class="" placeholder="Enter last name here..." required>
+    <input type="" id="lnam" placeholder="Enter last name here..." class="form-control" style="width: 250px; margin: auto;" required> <!--Gets the last name inputted by user-->
     <Br>
     <br>
 
 
-    <button type="button" class="btn btn-primary" py-click="checknam">Check</button>
+    <button type="button" class="btn btn-primary" py-click="checknam">Check</button> <!--Runs Python to check if the name is there-->
     <br><br>    
     <h1 style="color: white;">♬ ₊✧ﾟ.✩♬ ₊˚.🎧⋆☾⋆⁺₊✧♫⋆｡♪.</h1>
     
     <br>
-    <div id="output1" style="color: white;"></div>
+    <div id="output1" style="color: white; font-size: 25px;"></div>
     <script type="py" src="main.py"></script>
     <br>
 
@@ -117,7 +117,7 @@
 
 
 
-    <div style="position: fixed; bottom: 0; left: 0; width: 100%; height: 50px; opacity: 90%; background-color: #4C516D; text-align: center; color: white;"><p style="margin-top: 13px;">𝄞⨾𓍢ִ໋♬⋆.˚𝄢ᡣ𐭩 ‧₊˚♪ 𝄞₊˚⊹ Q2 ICT Project | Kiesha Sebastian (10-Jade) ‧₊˚♪ 𝄞₊˚⊹‧₊˚♪ 𝄞₊˚⊹♪𝄞♫ᝰ.ᐟ</p></div>  <!--From Q1 Proejct-->
+    <div style="position: fixed; bottom: 0; left: 0; width: 100%; height: 50px; opacity: 90%; background-color: #4C516D; text-align: center; color: white;"><p style="margin-top: 13px;">𝄞⨾𓍢ִ໋♬⋆.˚𝄢ᡣ𐭩 ‧₊˚♪ 𝄞₊˚⊹ Q2 ICT Project | Kiesha Sebastian (10-Jade) ‧₊˚♪ 𝄞₊˚⊹‧₊˚♪ 𝄞₊˚⊹♪𝄞♫ᝰ.ᐟ</p></div>  <!--From Q1 Project-->
      
 </body>
 </html>

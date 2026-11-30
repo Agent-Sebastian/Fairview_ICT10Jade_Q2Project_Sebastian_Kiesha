@@ -1,7 +1,7 @@
 from pyscript import display, document
 
 def add_members (e):
-    document.getElementById("output1").innerHTML = ""
+    document.getElementById("output1").innerHTML = "" #Refreshes output
 
     Grade_7 = {'Johnathan Price', 'John McTavish', 'Kyle Garrick', 'Simon Riley'}
     Grade_8 = {'Imran Zhakaev', 'Raul Menendez', 'Vladimir Makarov', 'Elias Walker'}        #all current members in the club

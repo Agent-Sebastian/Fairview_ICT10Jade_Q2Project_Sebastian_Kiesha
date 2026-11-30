@@ -1,13 +1,13 @@
 from pyscript import display, document
 
 def guess(e):
-    document.getElementById("output1").innerHTML = ""
+    document.getElementById("output1").innerHTML = "" #Refreshes output
 
-    input = document.getElementById("guessinggame").value.title()
-    correctanswer = "The Way We Were"
+    inputting = document.getElementById("guessinggame").value.title() #Gets inputted value by user
+    correctanswer = "The Way We Were" #The correct answer
 
-    checking = input in [correctanswer]
+    checking = inputting in [correctanswer] #checks is inputted value matches the correct answer
 
-    message = ("Wrong!", "Correct! The free Jollibee will be arriving soon!")
+    message = ("Wrong!", "Correct! The free Jollibee will be arriving soon!") #Display messages depending if the answer is correct
 
     document.getElementById("output1").innerHTML = message[checking]

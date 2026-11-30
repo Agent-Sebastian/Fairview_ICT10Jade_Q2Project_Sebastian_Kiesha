@@ -1,11 +1,11 @@
 from pyscript import display, document
 
 def find(e):
-    document.getElementById("output1").innerHTML = ""
+    document.getElementById("output1").innerHTML = "" #Refreshes output
 
-    element_Name = document.getElementById("symbol").value.title()
+    element_Name = document.getElementById("symbol").value.title() #Gets inputted symbol and turns it into title case
 
-    AllElements = {
+    AllElements = { #Dictionary of all Non-Metal Elements
     "H": ("Hydrogen", 1, 1.008),
 
     "He": ("Helium", 2, 4.0026),
@@ -42,11 +42,12 @@ def find(e):
     }
 
 
-    finder = AllElements.get(element_Name, ("Element not found", "-", "-"))
+    finder = AllElements.get(element_Name, ("Element not found", "-", "-")) #Displayed when element not found
 
-    document.getElementById("output1").innerHTML = f"""
+    document.getElementById("output1").innerHTML = f"""<b>
     Symbol: {element_Name}<br>
     Element: {finder[0]}<br>
     Atomic Number: {finder[1]}<br>
     Atomic Mass: {finder[2]}
-"""
+    </b>
+""" #Gets the element and its info
